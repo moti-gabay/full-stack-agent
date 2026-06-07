@@ -1,0 +1,7 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# Full-Stack AI Developer Agent – Python dependencies
+# ─────────────────────────────────────────────────────────────────────────────
+
+# Anthropic Python SDK — provides: anthropic.Anthropic, messages.create, etc.
+# Docs: https://docs.anthropic.com/en/api/getting-started
+anthropic>=0.40.0
